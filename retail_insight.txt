@@ -1,0 +1,13 @@
+# Key Insights
+
+## Sales
+- Region West contributes highest revenue
+- Sales peak in festive months (Oct-Dec)
+
+## Customers
+- 40% customers are repeat buyers
+- Top 10 customers contribute 30% revenue
+
+## Products
+- Electronics category is most profitable
+- Some products generate high sales but low profit
